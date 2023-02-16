@@ -15,6 +15,7 @@ Welcome to the Resource-Master wiki!
 13. Career foundry https://careerfoundry.com/
 14. Eduonix https://www.eduonix.com/
 15. Datacamp https://www.datacamp.com/
+16. Solo Learn
 
 
 
